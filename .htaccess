@@ -1,3 +1,9 @@
+# Permanently redirect the retired buffet-prices URL to its new homepage location.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^golden-corral-buffet-prices(?:/index\.html)?/?$ / [R=301,L]
+</IfModule>
+
 # ==========================================================================
 # Performance: text compression + browser caching
 # Hostinger (LiteSpeed/Apache) reads this file. If a module is unavailable,
