@@ -1,7 +1,7 @@
 # Permanently redirect the retired buffet-prices URL to its new homepage location.
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteRule ^golden-corral-buffet-prices(?:/index\.html)?/?$ / [R=301,L]
+  RewriteRule ^golden-corral-buffet-prices(?:/index[.]html)?/?$ / [R=301,L]
 </IfModule>
 
 # ==========================================================================
